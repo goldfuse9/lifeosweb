@@ -25,19 +25,22 @@
 <body>
 <main>
 <h1>LifeOS – Zásady ochrany soukromí</h1>
-<p class="muted">Platné od 3. 11. 2026 · iOS i Android · <a href="podminky">Podmínky použití</a> · <a href="#en">English version below</a></p>
+<p class="muted">Platné od 16. 11. 2026 · iOS i Android · <a href="podminky">Podmínky použití</a> · <a href="#en">English version below</a></p>
 
-<p>LifeOS je osobní zdravotní deník pro vás a vaši rodinu. Je postavený tak, aby vaše data zůstala <strong>jen ve vašem telefonu</strong>. Mimo telefon jde jen to, co je popsané níže — a kromě anonymního počítání instalací jen tehdy, když danou funkci sami zapnete.</p>
+<p>LifeOS je osobní zdravotní deník pro vás a vaši rodinu. Je postavený tak, aby vaše data zůstala <strong>jen ve vašem telefonu</strong>. Mimo telefon jde jen to, co je popsané níže — kromě účtu, anonymního počítání instalací a hlášení chyb jen tehdy, když danou funkci sami zapnete.</p>
 
 <h2>Kde jsou vaše data</h2>
 <ul>
   <li>Záznamy, dokumenty, léky, očkování, nouzové údaje, karty rodiny i údaje z Apple Zdraví a Health Connect se ukládají <strong>jen v telefonu</strong>, v zašifrované databázi (AES-256). Klíč chrání vaše heslo a volitelně otisk prstu nebo Face ID.</li>
-  <li>Účet se zakládá v telefonu. Nemáme k vašim datům přístup a nemůžeme je obnovit.</li>
+  <li><strong>Účet:</strong> při registraci uložíme na serveru LifeOS v EU váš e-mail a jméno (u přihlášení přes Apple nebo Google to, co nám předají) a zašifrovaný klíč k datům, který bez vašeho hesla nebo kódu pro obnovu nikdo neotevře — ani my. Slouží k přihlášení, obnově hesla a obnově dat na novém telefonu. Ke zdravotním údajům v telefonu přístup nemáme.</li>
   <li><strong>Zálohy</strong> jsou šifrované vaším heslem. Ruční zálohu uložíte, kam chcete. Automatická záloha (když ji zapnete) se ukládá do složky aplikace; na iPhonu je pak součástí zálohy telefonu na iCloud. Bez hesla ji nikdo neotevře, ani my.</li>
   <li><strong>Sdílení profilu přes QR kód</strong> probíhá přímo z telefonu do telefonu, přes náš server nejde.</li>
 </ul>
 
 <h2>Co se odesílá mimo telefon</h2>
+
+<h3>Vždy: účet</h3>
+<p>E-mail, jméno a zašifrovaný klíč k datům (viz výše). Nic ze zdravotní karty.</p>
 
 <h3>Vždy: anonymní počítání instalací</h3>
 <p>Jednou denně aplikace pošle na server LifeOS náhodné ID instalace (vznikne v telefonu a s vámi nesouvisí), platformu (iOS/Android) a verzi aplikace. Slouží jen k tomu, abychom věděli, kolik instalací a verzí se používá. Nejde nic dalšího — žádné jméno, e-mail, poloha ani zdravotní údaje.</p>
@@ -48,6 +51,10 @@
   <li><strong>Čtení textu přes OCR.space:</strong> zmenšená fotka dokumentu se pošle přes server LifeOS do služby OCR.space k přečtení textu. Nic se neukládá. Bez zapnutí čte text sám telefon.</li>
   <li><strong>Digitální školka</strong> (jen po propojení kódem od školky). Do školky jde to, co sami odešlete: omluvenky, kdo dítě vyzvedne, zprávy učitelkám, odpovědi na akce, vaše jméno a kontakt, alergie, zdravotní omezení a postup při potížích, a léky, které má dítě ve školce dostávat (název, dávka, časy, pokyn a váš souhlas). Ze školky přicházejí zprávy, jídelníček, akce, fotky a platby. Data jsou uložená na serveru školky v EU; jejich správcem je vaše školka. Ostatní data z LifeOS (zdravotní karta, dokumenty, jiní členové rodiny) do školky nejdou.</li>
   <li><strong>Vzkaz vývojáři</strong> (Já → Napsat nám): text vzkazu, verze aplikace a anonymní kód telefonu.</li>
+</ul>
+<h3>Hlášení chyb</h3>
+<ul>
+  <li>Když aplikace narazí na chybu, pošle druh chyby, místo v kódu, verzi aplikace, systém a náhodné ID instalace. Text se v telefonu i na serveru čistí od osobních údajů; bez jména, e-mailu a dat z aplikace. Slouží jen k opravě chyb.</li>
 </ul>
 
 <h3>Služby telefonu</h3>
@@ -76,11 +83,13 @@
   <li><strong>OCR.space</strong> — čtení textu z fotky (jen po zapnutí, nic neukládá).</li>
 </ul>
 <p>Tyto služby smějí údaje použít jen ke zpracování pro LifeOS a musí je chránit stejně jako my.</p>
-<p>Právní základ: u zdravotních údajů, AI, OCR a školky váš výslovný souhlas, který dáváte zapnutím funkce a můžete ho kdykoli vypnout. U anonymního počítání instalací náš oprávněný zájem znát počet používaných verzí.</p>
+<p>Právní základ: u zdravotních údajů, AI, OCR a školky váš výslovný souhlas, který dáváte zapnutím funkce a můžete ho kdykoli vypnout. U účtu plnění smlouvy (bez něj se nelze přihlásit). U anonymního počítání instalací a hlášení chyb náš oprávněný zájem znát počet používaných verzí a opravovat chyby.</p>
 
 <h2>Jak dlouho údaje uchováváme</h2>
 <ul>
   <li><strong>Data v telefonu a zálohy:</strong> dokud je sami nesmažete.</li>
+  <li><strong>Účet (e-mail, jméno, zašifrovaný klíč):</strong> dokud účet nesmažete.</li>
+  <li><strong>Hlášení chyb:</strong> nejdéle 1 rok.</li>
   <li><strong>ID instalace a verze:</strong> po dobu používání aplikace; po smazání účtu v aplikaci vznikne nové ID a staré už s ničím nesouvisí.</li>
   <li><strong>Fotky a text pro čtení přes AI a OCR:</strong> my je neukládáme vůbec; u Anthropic nejdéle 30 dnů.</li>
   <li><strong>Vzkaz vývojáři:</strong> do vyřízení, nejdéle 2 roky.</li>
@@ -93,7 +102,7 @@
 <h2 id="smazani">Smazání dat a účtu</h2>
 <div class="box">
 <ul>
-  <li><strong>Vše v telefonu:</strong> Já → Nebezpečná zóna → Smazat účet. Smaže se zašifrovaná databáze, automatické zálohy i anonymní účet na serveru LifeOS a zruší se propojení se školkou. Smazáním aplikace zmizí také všechna data v telefonu.</li>
+  <li><strong>Vše v telefonu:</strong> Já → Nebezpečná zóna → Smazat účet. Smaže se zašifrovaná databáze, automatické zálohy i účet na serveru LifeOS (e-mail, jméno a zašifrovaný klíč) a zruší se propojení se školkou. Smazáním aplikace zmizí také všechna data v telefonu.</li>
   <li><strong>Školka:</strong> údaje, které jste školce poslali, spravuje školka; o smazání požádejte ji (nebo nás, předáme to).</li>
   <li><strong>Čtení přes AI a OCR:</strong> vypnutím odvoláte souhlas; skeny se neukládají.</li>
   <li><strong>Cokoli jiného</strong> (např. vzkaz vývojáři nebo ID instalace): napište na <a href="mailto:artejsem@gmail.com">artejsem@gmail.com</a>, smažeme do 30 dnů.</li>
@@ -113,19 +122,22 @@
 <hr>
 
 <h1 id="en">LifeOS – Privacy Policy</h1>
-<p class="muted">Effective 3 November 2026 · iOS and Android</p>
+<p class="muted">Effective 16 November 2026 · iOS and Android</p>
 
-<p>LifeOS is a personal health journal for you and your family. It is built so that your data stays <strong>only on your phone</strong>. Only what is described below leaves the phone — and, apart from anonymous install counting, only when you turn that feature on.</p>
+<p>LifeOS is a personal health journal for you and your family. It is built so that your data stays <strong>only on your phone</strong>. Only what is described below leaves the phone — apart from your account, anonymous install counting and error reports, only when you turn that feature on.</p>
 
 <h2>Where your data is</h2>
 <ul>
   <li>Records, documents, medications, vaccinations, emergency details, family cards and data from Apple Health and Health Connect are stored <strong>only on the phone</strong>, in an encrypted database (AES-256). The key is protected by your password and optionally your fingerprint or Face ID.</li>
-  <li>The account is created on the device. We have no access to your data and cannot recover it.</li>
+  <li><strong>Account:</strong> when you register, we store your e-mail and name on the LifeOS server in the EU (for Apple or Google sign-in, what they share with us) and an encrypted data key that no one — including us — can open without your password or recovery code. It is used for sign-in, password recovery and restoring your data on a new phone. We have no access to the health data on your phone.</li>
   <li><strong>Backups</strong> are encrypted with your password. You keep manual backups wherever you like. The automatic backup (if you turn it on) is stored in the app's folder; on iPhone it is then part of the phone's iCloud backup. No one can open it without the password, including us.</li>
   <li><strong>Profile sharing by QR code</strong> goes directly from phone to phone, not through our server.</li>
 </ul>
 
 <h2>What leaves the phone</h2>
+
+<h3>Always: your account</h3>
+<p>E-mail, name and the encrypted data key (see above). Nothing from your health record.</p>
 
 <h3>Always: anonymous install counting</h3>
 <p>Once a day the app sends the LifeOS server a random install ID (created on the phone and not linked to you), the platform (iOS/Android) and the app version. It is used only to know how many installs and versions are in use. Nothing else is sent — no name, e-mail, location or health data.</p>
@@ -136,6 +148,10 @@
   <li><strong>Text reading via OCR.space:</strong> a reduced photo of the document is sent through the LifeOS server to OCR.space to read the text. Nothing is stored. Without it, the phone reads the text itself.</li>
   <li><strong>Digital nursery</strong> (only after linking with a code from the nursery). What you send yourself goes to the nursery: absence notes, who picks the child up, messages to teachers, replies to events, your name and contact, allergies, health restrictions and what to do if problems arise, and medications the child should receive at the nursery (name, dose, times, instructions and your consent). Messages, menus, events, photos and payments come from the nursery. The data is stored on the nursery server in the EU; the nursery is its controller. Other LifeOS data (the health record, documents, other family members) does not go to the nursery.</li>
   <li><strong>Message to the developer</strong> (Me → Write to us): the message text, app version and an anonymous phone code.</li>
+</ul>
+<h3>Error reports</h3>
+<ul>
+  <li>When the app hits an error, it sends the error type, the place in the code, app version, system and a random install ID. The text is cleaned of personal data on the phone and again on the server; no name, e-mail or app data. Used only to fix bugs.</li>
 </ul>
 
 <h3>Phone services</h3>
@@ -164,11 +180,13 @@
   <li><strong>OCR.space</strong> — reading text from photos (only when turned on, stores nothing).</li>
 </ul>
 <p>These services may use the data only to process it for LifeOS and must protect it as we do.</p>
-<p>Legal basis: for health data, AI, OCR and the nursery, your explicit consent, given by turning the feature on and withdrawable at any time. For anonymous install counting, our legitimate interest in knowing how many versions are in use.</p>
+<p>Legal basis: for health data, AI, OCR and the nursery, your explicit consent, given by turning the feature on and withdrawable at any time. For the account, performance of the contract (you cannot sign in without it). For anonymous install counting and error reports, our legitimate interest in knowing how many versions are in use and fixing bugs.</p>
 
 <h2>How long we keep data</h2>
 <ul>
   <li><strong>Data on the phone and backups:</strong> until you delete them.</li>
+  <li><strong>Account (e-mail, name, encrypted key):</strong> until you delete the account.</li>
+  <li><strong>Error reports:</strong> at most 1 year.</li>
   <li><strong>Install ID and version:</strong> while you use the app; deleting the account in the app creates a new ID and the old one is no longer linked to anything.</li>
   <li><strong>Photos and text for AI and OCR reading:</strong> we do not store them at all; at Anthropic for up to 30 days.</li>
   <li><strong>Message to the developer:</strong> until resolved, at most 2 years.</li>
@@ -181,7 +199,7 @@
 <h2 id="delete">Deleting data and the account</h2>
 <div class="box">
 <ul>
-  <li><strong>Everything on the phone:</strong> Me → Danger zone → Delete account. This deletes the encrypted database, automatic backups and the anonymous account on the LifeOS server, and removes the nursery link from the phone. Deleting the app also removes all data on the phone.</li>
+  <li><strong>Everything on the phone:</strong> Me → Danger zone → Delete account. This deletes the encrypted database, automatic backups and your account on the LifeOS server (e-mail, name and encrypted key), and removes the nursery link from the phone. Deleting the app also removes all data on the phone.</li>
   <li><strong>Nursery:</strong> the data you sent to the nursery is managed by the nursery; ask it to delete it (or ask us and we will pass it on).</li>
   <li><strong>AI and OCR reading:</strong> turning it off withdraws consent; scans are not stored.</li>
   <li><strong>Anything else</strong> (e.g. a message to the developer or the install ID): write to <a href="mailto:artejsem@gmail.com">artejsem@gmail.com</a>; we delete it within 30 days.</li>
