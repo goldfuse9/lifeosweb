@@ -27,12 +27,13 @@
 <h1>LifeOS – Zásady ochrany soukromí</h1>
 <p class="muted">Platné od 17. 12. 2026 · iOS i Android · <a href="podminky">Podmínky použití</a> · <a href="#en">English version below</a></p>
 
-<p>LifeOS je osobní zdravotní deník pro vás a vaši rodinu. Je postavený tak, aby vaše data zůstala <strong>jen ve vašem telefonu</strong>. Mimo telefon jde jen to, co je popsané níže — kromě účtu, anonymního počítání instalací, hlášení chyb a statistiky používání jen tehdy, když danou funkci sami zapnete.</p>
+<p>LifeOS je osobní zdravotní deník pro vás a vaši rodinu. Je postavený tak, aby vaše data mohl číst <strong>jen váš telefon</strong>. Mimo telefon jde jen to, co je popsané níže — kromě účtu, šifrované zálohy, anonymního počítání instalací, hlášení chyb a statistiky používání jen tehdy, když danou funkci sami zapnete.</p>
 
 <h2>Kde jsou vaše data</h2>
 <ul>
-  <li>Záznamy, dokumenty, léky, očkování, nouzové údaje, karty rodiny i údaje z Apple Zdraví a Health Connect se ukládají <strong>jen v telefonu</strong>, v zašifrované databázi (AES-256). Klíč chrání vaše heslo a volitelně otisk prstu nebo Face ID.</li>
+  <li>Záznamy, dokumenty, léky, očkování, nouzové údaje, karty rodiny i údaje z Apple Zdraví a Health Connect se ukládají <strong>v telefonu</strong>, v zašifrované databázi (AES-256). Klíč chrání vaše heslo a volitelně otisk prstu nebo Face ID.</li>
   <li><strong>Účet:</strong> při registraci uložíme na serveru LifeOS v EU váš e-mail a jméno (u přihlášení přes Apple nebo Google to, co nám předají) a zašifrovaný klíč k datům, který bez vašeho hesla nebo kódu pro obnovu nikdo neotevře — ani my. Slouží k přihlášení, obnově hesla a obnově dat na novém telefonu. Ke zdravotním údajům v telefonu přístup nemáme.</li>
+  <li><strong>Záloha na server LifeOS</strong> (u účtu, výchozí zapnutá, lze vypnout v Já → Záloha): jednou denně telefon nahraje na server v EU (Frankfurt) zálohu karet, záznamů a souborů. Ještě v telefonu ji zašifruje klíčem vašeho účtu (AES-256-GCM); server klíč nemá, obsah nepřečte a vidí jen velikost a čas. Po přeinstalaci aplikace nebo na novém telefonu se po přihlášení k účtu data vrátí. Vypnutím se záloha ze serveru smaže.</li>
   <li><strong>Zálohy</strong> jsou šifrované vaším heslem. Ruční zálohu uložíte, kam chcete. Automatická záloha (když ji zapnete) se ukládá do složky aplikace; na iPhonu je pak součástí zálohy telefonu na iCloud. Bez hesla ji nikdo neotevře, ani my.</li>
   <li><strong>Sdílení profilu přes QR kód</strong> probíhá přímo z telefonu do telefonu, přes náš server nejde.</li>
 </ul>
@@ -105,7 +106,7 @@
 <h2 id="smazani">Smazání dat a účtu</h2>
 <div class="box">
 <ul>
-  <li><strong>Vše v telefonu:</strong> Já → Nebezpečná zóna → Smazat účet. Smaže se zašifrovaná databáze, automatické zálohy i účet na serveru LifeOS (e-mail, jméno a zašifrovaný klíč) a zruší se propojení se školkou. Smazáním aplikace zmizí také všechna data v telefonu.</li>
+  <li><strong>Vše v telefonu:</strong> Já → Nebezpečná zóna → Smazat účet. Smaže se zašifrovaná databáze, automatické zálohy, záloha na serveru i účet na serveru LifeOS (e-mail, jméno a zašifrovaný klíč) a zruší se propojení se školkou. Smazáním aplikace zmizí také všechna data v telefonu.</li>
   <li><strong>Školka:</strong> údaje, které jste školce poslali, spravuje školka; o smazání požádejte ji (nebo nás, předáme to).</li>
   <li><strong>Čtení přes AI a OCR:</strong> vypnutím odvoláte souhlas; skeny se neukládají.</li>
   <li><strong>Cokoli jiného</strong> (např. vzkaz vývojáři nebo ID instalace): napište na <a href="mailto:artejsem@gmail.com">artejsem@gmail.com</a>, smažeme do 30 dnů.</li>
@@ -127,12 +128,13 @@
 <h1 id="en">LifeOS – Privacy Policy</h1>
 <p class="muted">Effective 17 December 2026 · iOS and Android</p>
 
-<p>LifeOS is a personal health journal for you and your family. It is built so that your data stays <strong>only on your phone</strong>. Only what is described below leaves the phone — apart from your account, anonymous install counting, error reports and usage statistics, only when you turn that feature on.</p>
+<p>LifeOS is a personal health journal for you and your family. It is built so that <strong>only your phone</strong> can read your data. Only what is described below leaves the phone — apart from your account, the encrypted backup, anonymous install counting, error reports and usage statistics, only when you turn that feature on.</p>
 
 <h2>Where your data is</h2>
 <ul>
-  <li>Records, documents, medications, vaccinations, emergency details, family cards and data from Apple Health and Health Connect are stored <strong>only on the phone</strong>, in an encrypted database (AES-256). The key is protected by your password and optionally your fingerprint or Face ID.</li>
+  <li>Records, documents, medications, vaccinations, emergency details, family cards and data from Apple Health and Health Connect are stored <strong>on the phone</strong>, in an encrypted database (AES-256). The key is protected by your password and optionally your fingerprint or Face ID.</li>
   <li><strong>Account:</strong> when you register, we store your e-mail and name on the LifeOS server in the EU (for Apple or Google sign-in, what they share with us) and an encrypted data key that no one — including us — can open without your password or recovery code. It is used for sign-in, password recovery and restoring your data on a new phone. We have no access to the health data on your phone.</li>
+  <li><strong>Backup to the LifeOS server</strong> (with an account, on by default, can be turned off in Me → Backup): once a day the phone uploads a backup of cards, records and files to a server in the EU (Frankfurt). It is encrypted on the phone with your account key (AES-256-GCM); the server does not have the key, cannot read the content and sees only size and time. After reinstalling the app or on a new phone, signing in to your account brings the data back. Turning it off deletes the backup from the server.</li>
   <li><strong>Backups</strong> are encrypted with your password. You keep manual backups wherever you like. The automatic backup (if you turn it on) is stored in the app's folder; on iPhone it is then part of the phone's iCloud backup. No one can open it without the password, including us.</li>
   <li><strong>Profile sharing by QR code</strong> goes directly from phone to phone, not through our server.</li>
 </ul>
@@ -205,7 +207,7 @@
 <h2 id="delete">Deleting data and the account</h2>
 <div class="box">
 <ul>
-  <li><strong>Everything on the phone:</strong> Me → Danger zone → Delete account. This deletes the encrypted database, automatic backups and your account on the LifeOS server (e-mail, name and encrypted key), and removes the nursery link from the phone. Deleting the app also removes all data on the phone.</li>
+  <li><strong>Everything on the phone:</strong> Me → Danger zone → Delete account. This deletes the encrypted database, automatic backups, the backup on the server and your account on the LifeOS server (e-mail, name and encrypted key), and removes the nursery link from the phone. Deleting the app also removes all data on the phone.</li>
   <li><strong>Nursery:</strong> the data you sent to the nursery is managed by the nursery; ask it to delete it (or ask us and we will pass it on).</li>
   <li><strong>AI and OCR reading:</strong> turning it off withdraws consent; scans are not stored.</li>
   <li><strong>Anything else</strong> (e.g. a message to the developer or the install ID): write to <a href="mailto:artejsem@gmail.com">artejsem@gmail.com</a>; we delete it within 30 days.</li>
